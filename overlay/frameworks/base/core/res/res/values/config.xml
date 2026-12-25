@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- droidless: disable telemetry / analytics / crash reporting hooks -->
+    <bool name="config_useDevInputEventForAudioJack">false</bool>
+    <bool name="config_enableAutoPowerModes">true</bool>
+    <bool name="config_disableTransitionAnimation">true</bool>
+    <bool name="config_showNavigationBar">false</bool>
+    <bool name="config_automatic_brightness_available">false</bool>
+    <bool name="config_supportAutoRotation">false</bool>
+    <bool name="config_bluetooth_adapter_quick_toggle">false</bool>
+    <bool name="config_voice_capable">false</bool>
+    <bool name="config_sms_capable">false</bool>
+    <bool name="config_hasRecents">false</bool>
+    <!-- power: aggressive idle -->
+    <integer name="config_networkWakeupPacketMark">0</integer>
+    <bool name="config_lowPowerModeEnabled">true</bool>
+</resources>
